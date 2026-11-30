@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+data/raw/
+data/cleaned/
+data/features/
+
+*.duckdb
+*.duckdb.wal
+*.zip
+
+backups/
+.pbi/
+.env

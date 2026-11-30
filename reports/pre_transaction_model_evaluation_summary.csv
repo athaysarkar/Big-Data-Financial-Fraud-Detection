@@ -1,0 +1,2 @@
+Model,Threshold,Total_Transactions,True_Positive,False_Positive,True_Negative,False_Negative,Precision,Recall,F1_Score,PR_AUC,Expected_Cost,FN_Cost_Assumption,FP_Cost_Assumption
+Pre-Transaction Weighted Random Forest,0.1,1272829,1624,12504,1258695,6,0.11494903737259343,0.996319018404908,0.20611752760502602,0.8507296684241378,131040,1000,10

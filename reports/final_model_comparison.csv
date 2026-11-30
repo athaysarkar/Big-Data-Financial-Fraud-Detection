@@ -1,0 +1,4 @@
+Model,Split_Method,Feature_Set,Threshold,Precision,Recall,F1_Score,PR_AUC,Expected_Cost
+Corrected Temporal Weighted RF,Temporal,11 features; includes new balances,0.3,0.995172,0.996977,0.996074,0.998965,5080
+Pre-Transaction Temporal Weighted RF,Temporal,9 features; excludes new balances,0.3,0.594292,0.994559,0.744007,0.944008,20230
+Random-Split Weighted RF,Random,11 features; includes new balances,0.3,0.970131,0.996319,0.983051,0.994829,6500

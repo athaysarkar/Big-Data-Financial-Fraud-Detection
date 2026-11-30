@@ -1,0 +1,2 @@
+Model,Threshold,Total_Transactions,True_Positive,False_Positive,True_Negative,False_Negative,Precision,Recall,F1_Score,Accuracy,PR_AUC,Expected_Cost,FN_Cost_Assumption,FP_Cost_Assumption,Selection_Status
+Pre-Transaction Temporal Weighted Random Forest,0.3,123580,1645,1123,120803,9,0.5942919075144508,0.9945586457073761,0.7440072365445499,0.9908399417381454,0.9440077227159879,20230,1000,10,Provisional - Further Validation Required

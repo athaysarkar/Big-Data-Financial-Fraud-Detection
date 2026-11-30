@@ -1,0 +1,2 @@
+Model,Validation_Type,Threshold,Total_Transactions,True_Positive,False_Positive,True_Negative,False_Negative,Precision,Recall,F1_Score,Accuracy
+Weighted Random Forest,Temporal Holdout,0.3,123580,1654,37,121889,0,0.9781194559432289,1.0,0.9889387144992526,0.9997005988023953

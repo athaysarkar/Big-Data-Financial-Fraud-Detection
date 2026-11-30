@@ -1,0 +1,2 @@
+Model,Threshold,Total_Transactions,True_Positive,False_Positive,True_Negative,False_Negative,Precision,Recall,F1_Score,Accuracy
+Weighted Random Forest,0.3,1272829,1624,50,1271149,6,0.970131421744325,0.996319018404908,0.9830508474576272,0.9999560035165761

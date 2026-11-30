@@ -1,0 +1,4 @@
+Dataset,Minimum_Step,Maximum_Step,Total_Transactions,Fraud_Transactions,Legitimate_Transactions,Fraud_Rate_Percent
+Training,1,480,6039443,5349,6034094,0.088568
+Validation,481,594,199597,1210,198387,0.606222
+Testing,595,743,123580,1654,121926,1.338404

@@ -1,0 +1,3 @@
+Engine,Total_Transactions,Total_Amount,Execution_Time_Seconds,Peak_Memory_MB
+DuckDB,6362620,1144392944759.7202,1.1061,173.57
+Pandas,6362620,1144392944759.77,0.7232,162.99

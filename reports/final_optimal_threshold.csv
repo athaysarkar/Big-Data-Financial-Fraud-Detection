@@ -1,0 +1,2 @@
+Selected_Threshold,Validation_Expected_Cost,Default_Threshold_Cost,Cost_Reduction_Percent,FN_Cost_Assumption,FP_Cost_Assumption,Selection_Dataset
+0.24,21370.0,124080.0,82.77724049000645,1000,10,Validation

@@ -1,0 +1,4 @@
+Model,Feature_Availability,Threshold,Total_Transactions,True_Positive,False_Positive,True_Negative,False_Negative,Precision,Recall,F1_Score,PR_AUC,Expected_Cost,FN_Cost_Assumption,FP_Cost_Assumption
+Legacy Post-Tx RF (11 Features),Includes post-transaction balance features,0.3,123580,1649,8,121918,5,0.995171998,0.996977025,0.996073694,0.998964802,5080,1000,10
+Legacy Pre-Tx RF (9 Features),Uses pre-transaction features,0.3,123580,1645,1123,120803,9,0.594291908,0.994558646,0.744007237,0.944007723,20230,1000,10
+Final Pre-Tx RF (19 Features),Pre-transaction features; threshold selected on validation data,0.24,123580,1644,1230,120696,10,0.5720250521920668,0.9939540507859734,0.7261484098939929,0.9371440836371545,22300,1000,10

@@ -1,0 +1,2 @@
+Model,Training_Max_Step,Testing_Min_Step,Threshold,Total_Transactions,True_Positive,False_Positive,True_Negative,False_Negative,Precision,Recall,F1_Score,PR_AUC,Expected_Cost,FN_Cost_Per_Case,FP_Cost_Per_Case
+Temporal Weighted Random Forest,594,595,0.3,123580,1649,8,121918,5,0.9951719975859988,0.9969770253929867,0.9960736937481124,0.9989648017364422,5080,1000,10
